@@ -4,24 +4,41 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>RESTCUE Alliance | Roadside Professional Network</title>
-  <link rel="icon" type="image/svg+xml" href="./restcue-alliance-mark.svg" />
-  <link rel="apple-touch-icon" href="./restcue-alliance-mark.svg" />
+  <title>RPA | Roadside Professionals Alliance</title>
+  <link rel="icon" type="image/png" href="./roadside%20professional%20association%20logo%20shield.png" />
+  <link rel="apple-touch-icon" href="./roadside%20professional%20association%20logo%20shield.png" />
 
   <meta
     name="description"
-    content="RESTCUE Alliance is the professional standards and provider community behind the RESTCUE Network, built to certify and connect Georgia roadside professionals with modern dispatch opportunities."
+    content="Roadside Professionals Alliance (RPA), powered by RESTCUE, connects roadside professionals with verification, professional standards and dispatch opportunities."
   />
+
+  <meta name="theme-color" content="#0B1F3B" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Roadside Professionals Alliance" />
+  <meta property="og:title" content="RPA | Roadside Professionals Alliance" />
+  <meta property="og:description" content="Professional standards. Trusted response. Powered by RESTCUE." />
+  <meta property="og:image" content="https://raw.githubusercontent.com/SolSabaliEnt/rpa-landing/main/roadside%20professional%20association%20preview.png" />
+  <meta property="og:image:width" content="1672" />
+  <meta property="og:image:height" content="941" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="Roadside Professionals Alliance, powered by RESTCUE — advancing the roadside profession." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="RPA | Roadside Professionals Alliance" />
+  <meta name="twitter:description" content="Professional standards. Trusted response. Powered by RESTCUE." />
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/SolSabaliEnt/rpa-landing/main/roadside%20professional%20association%20preview.png" />
+  <meta name="twitter:image:alt" content="Roadside Professionals Alliance social preview" />
 
   <style>
     :root {
-      --peach-orange: #FF6A3D;
-      --georgia-green: #6B7F4D;
-      --roadway-charcoal: #22262B;
-      --steel-gray: #6D7278;
-      --clean-white: #F7F7F7;
-      --soft-peach: #FFF1EA;
-      --light-gray: #E6E8EB;
+      --accent-teal: #0F766E;
+      --restcue-mint: #22D3A6;
+      --institutional-slate: #64748B;
+      --deep-navy: #0B1F3B;
+      --text-slate: #475569;
+      --off-white: #F8FAFC;
+      --soft-mint: #EAF7F4;
+      --light-gray: #E2E8F0;
       --white: #FFFFFF;
     }
 
@@ -35,8 +52,8 @@
 
     body {
       margin: 0;
-      background: var(--clean-white);
-      color: var(--roadway-charcoal);
+      background: var(--off-white);
+      color: var(--deep-navy);
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       overflow-x: hidden;
     }
@@ -52,9 +69,9 @@
 
     .hero {
       background:
-        radial-gradient(circle at 85% 12%, rgba(255,106,61,.20), transparent 34%),
-        radial-gradient(circle at 18% 88%, rgba(107,127,77,.16), transparent 32%),
-        linear-gradient(135deg, #FFFFFF 0%, #F7F7F7 52%, #E6E8EB 100%);
+        radial-gradient(circle at 85% 12%, rgba(34,211,166,.11), transparent 34%),
+        radial-gradient(circle at 18% 88%, rgba(100,116,139,.10), transparent 32%),
+        linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 52%, #E2E8F0 100%);
       padding: 30px 48px 104px;
     }
 
@@ -74,26 +91,25 @@
     }
 
     .logo-image {
-      width: 68px;
-      height: 68px;
+      width: clamp(220px, 25vw, 328px);
+      height: auto;
       object-fit: contain;
       display: block;
       flex-shrink: 0;
-      filter: drop-shadow(0 14px 24px rgba(34,38,43,.12));
     }
 
     .brand-name {
       font-size: 24px;
       font-weight: 950;
       letter-spacing: .08em;
-      color: var(--roadway-charcoal);
+      color: var(--deep-navy);
       line-height: 1;
     }
 
     .brand-sub {
       margin-top: 4px;
       font-size: 11px;
-      color: var(--steel-gray);
+      color: var(--text-slate);
       text-transform: uppercase;
       letter-spacing: .12em;
       font-weight: 800;
@@ -107,13 +123,13 @@
 
     .nav-link {
       font-size: 14px;
-      color: var(--roadway-charcoal);
+      color: var(--deep-navy);
       font-weight: 800;
       cursor: pointer;
     }
 
     .nav-button {
-      background: var(--roadway-charcoal);
+      background: var(--deep-navy);
       color: var(--white);
       padding: 12px 18px;
       border-radius: 999px;
@@ -133,7 +149,7 @@
 
     .kicker,
     .eyebrow,
-    .eyebrow-peach {
+    .eyebrow-accent {
       margin: 0 0 12px;
       font-size: 12px;
       font-weight: 950;
@@ -145,7 +161,7 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      color: var(--peach-orange);
+      color: var(--accent-teal);
       font-size: 13px;
       margin-bottom: 22px;
     }
@@ -154,16 +170,16 @@
       width: 9px;
       height: 9px;
       border-radius: 99px;
-      background: var(--peach-orange);
-      box-shadow: 0 0 0 7px rgba(255,106,61,.13);
+      background: var(--restcue-mint);
+      box-shadow: 0 0 0 7px rgba(34,211,166,.13);
     }
 
     .eyebrow {
-      color: var(--georgia-green);
+      color: var(--institutional-slate);
     }
 
-    .eyebrow-peach {
-      color: var(--peach-orange);
+    .eyebrow-accent {
+      color: var(--restcue-mint);
     }
 
     h1,
@@ -179,13 +195,13 @@
       font-size: 78px;
       line-height: .92;
       letter-spacing: -.07em;
-      color: var(--roadway-charcoal);
+      color: var(--deep-navy);
     }
 
     .hero-text {
       max-width: 650px;
       margin-bottom: 34px;
-      color: var(--steel-gray);
+      color: var(--text-slate);
       font-size: 20px;
       line-height: 1.65;
     }
@@ -210,14 +226,14 @@
     }
 
     .primary-button {
-      background: linear-gradient(135deg, var(--peach-orange), #F15A24);
-      color: var(--white);
-      box-shadow: 0 18px 38px rgba(255,106,61,.28);
+      background: var(--restcue-mint);
+      color: var(--deep-navy);
+      box-shadow: 0 18px 38px rgba(34,211,166,.20);
     }
 
     .secondary-button {
       background: var(--white);
-      color: var(--roadway-charcoal);
+      color: var(--deep-navy);
       border: 1px solid var(--light-gray);
     }
 
@@ -242,15 +258,15 @@
       display: flex;
       flex-direction: column;
       gap: 7px;
-      box-shadow: 0 18px 44px rgba(34,38,43,.06);
+      box-shadow: 0 18px 44px rgba(11,31,59,.06);
     }
 
     .trust-item strong {
-      color: var(--roadway-charcoal);
+      color: var(--deep-navy);
     }
 
     .trust-item span {
-      color: var(--steel-gray);
+      color: var(--text-slate);
       font-size: 14px;
       line-height: 1.5;
     }
@@ -260,14 +276,14 @@
       border: 1px solid var(--light-gray);
       border-radius: 36px;
       padding: 30px;
-      box-shadow: 0 30px 80px rgba(34,38,43,.14);
+      box-shadow: 0 30px 80px rgba(11,31,59,.14);
     }
 
     .card-top {
       display: flex;
       justify-content: space-between;
       gap: 14px;
-      color: var(--steel-gray);
+      color: var(--text-slate);
       font-size: 12px;
       text-transform: uppercase;
       letter-spacing: .12em;
@@ -275,7 +291,7 @@
     }
 
     .card-top strong {
-      color: var(--roadway-charcoal);
+      color: var(--deep-navy);
     }
 
     .profile {
@@ -284,7 +300,7 @@
       gap: 16px;
       padding: 18px;
       border-radius: 26px;
-      background: var(--clean-white);
+      background: var(--off-white);
       margin-bottom: 18px;
     }
 
@@ -298,7 +314,7 @@
       align-items: center;
       justify-content: center;
       overflow: hidden;
-      box-shadow: 0 12px 26px rgba(34,38,43,.08);
+      box-shadow: 0 12px 26px rgba(11,31,59,.08);
       flex-shrink: 0;
     }
 
@@ -312,13 +328,13 @@
     .profile-title {
       margin: 0;
       font-size: 20px;
-      color: var(--roadway-charcoal);
+      color: var(--deep-navy);
       letter-spacing: -.02em;
     }
 
     .profile-text {
       margin: 5px 0 0;
-      color: var(--steel-gray);
+      color: var(--text-slate);
       font-size: 14px;
     }
 
@@ -332,7 +348,7 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      color: var(--roadway-charcoal);
+      color: var(--deep-navy);
       font-size: 14px;
       font-weight: 800;
     }
@@ -341,8 +357,8 @@
       width: 22px;
       height: 22px;
       border-radius: 99px;
-      background: var(--soft-peach);
-      color: var(--peach-orange);
+      background: var(--soft-mint);
+      color: var(--accent-teal);
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -351,7 +367,7 @@
     }
 
     .dispatch-card {
-      background: linear-gradient(135deg, var(--roadway-charcoal), #111418);
+      background: linear-gradient(135deg, var(--deep-navy), #071527);
       color: var(--white);
       border-radius: 28px;
       padding: 22px;
@@ -381,12 +397,12 @@
       font-size: 54px;
       line-height: 1;
       letter-spacing: -.055em;
-      color: var(--roadway-charcoal);
+      color: var(--deep-navy);
     }
 
     .section-text {
       margin: 20px 0 0;
-      color: var(--steel-gray);
+      color: var(--text-slate);
       font-size: 18px;
       line-height: 1.7;
     }
@@ -404,18 +420,18 @@
       border: 1px solid var(--light-gray);
       border-radius: 30px;
       padding: 24px;
-      box-shadow: 0 20px 48px rgba(34,38,43,.07);
+      box-shadow: 0 20px 48px rgba(11,31,59,.07);
     }
 
     .feature-icon {
-      color: var(--peach-orange);
+      color: var(--accent-teal);
       font-size: 22px;
       margin-bottom: 28px;
     }
 
     .card-title {
       margin: 0 0 10px;
-      color: var(--roadway-charcoal);
+      color: var(--deep-navy);
       font-size: 21px;
       line-height: 1.1;
       letter-spacing: -.035em;
@@ -423,15 +439,15 @@
 
     .card-text {
       margin: 0;
-      color: var(--steel-gray);
+      color: var(--text-slate);
       font-size: 15px;
       line-height: 1.65;
     }
 
     .dark-band {
       background:
-        radial-gradient(circle at 90% 10%, rgba(255,106,61,.22), transparent 34%),
-        linear-gradient(135deg, var(--roadway-charcoal), #111418);
+        radial-gradient(circle at 90% 10%, rgba(34,211,166,.12), transparent 34%),
+        linear-gradient(135deg, var(--deep-navy), #071527);
       color: var(--white);
       padding: 118px 48px;
     }
@@ -468,7 +484,7 @@
     }
 
     .metric strong {
-      color: var(--peach-orange);
+      color: var(--restcue-mint);
       font-size: 22px;
     }
 
@@ -479,8 +495,8 @@
     }
 
     .step-card {
-      background: var(--soft-peach);
-      border: 1px solid rgba(255,106,61,.14);
+      background: var(--soft-mint);
+      border: 1px solid rgba(34,211,166,.14);
       border-radius: 30px;
       padding: 24px;
     }
@@ -489,7 +505,7 @@
       width: 42px;
       height: 42px;
       border-radius: 15px;
-      background: var(--peach-orange);
+      background: var(--deep-navy);
       color: var(--white);
       display: flex;
       align-items: center;
@@ -512,7 +528,7 @@
       display: grid;
       grid-template-columns: .82fr 1.18fr;
       gap: 36px;
-      box-shadow: 0 24px 70px rgba(34,38,43,.08);
+      box-shadow: 0 24px 70px rgba(11,31,59,.08);
     }
 
     .badge-grid {
@@ -522,11 +538,11 @@
     }
 
     .badge {
-      background: var(--clean-white);
+      background: var(--off-white);
       border: 1px solid var(--light-gray);
       border-radius: 28px;
       padding: 22px;
-      color: var(--steel-gray);
+      color: var(--text-slate);
       line-height: 1.55;
     }
 
@@ -534,7 +550,7 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      color: var(--roadway-charcoal);
+      color: var(--deep-navy);
       margin-bottom: 12px;
     }
 
@@ -542,8 +558,8 @@
       width: 28px;
       height: 28px;
       border-radius: 99px;
-      background: var(--georgia-green);
-      color: var(--white);
+      background: var(--restcue-mint);
+      color: var(--deep-navy);
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -559,13 +575,13 @@
       max-width: 1180px;
       margin: 0 auto;
       background:
-        radial-gradient(circle at 100% 0%, rgba(255,106,61,.34), transparent 34%),
-        radial-gradient(circle at 0% 100%, rgba(107,127,77,.28), transparent 32%),
-        linear-gradient(135deg, var(--roadway-charcoal), #111418);
+        radial-gradient(circle at 100% 0%, rgba(34,211,166,.16), transparent 34%),
+        radial-gradient(circle at 0% 100%, rgba(100,116,139,.15), transparent 32%),
+        linear-gradient(135deg, var(--deep-navy), #071527);
       color: var(--white);
       border-radius: 44px;
       padding: 74px;
-      box-shadow: 0 28px 80px rgba(34,38,43,.22);
+      box-shadow: 0 28px 80px rgba(11,31,59,.22);
     }
 
     .cta-title {
@@ -586,10 +602,20 @@
 
     .footer {
       padding: 0 48px 42px;
-      color: var(--steel-gray);
+      color: var(--text-slate);
       text-align: center;
       font-size: 14px;
     }
+
+    .footer-brand { display: inline-block; margin-bottom: 14px; }
+    .footer-brand img { width: min(220px, 70vw); height: auto; display: block; }
+    .footer-tagline { color: var(--deep-navy); font-weight: 800; margin: 0 0 8px; }
+    .footer-network { color: var(--text-slate); margin: 0; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+    .footer a:not(.footer-brand) { text-decoration: underline; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid var(--accent-teal); outline-offset: 4px; }
+    .dark-band a:focus-visible, .cta-card a:focus-visible { outline-color: var(--restcue-mint); }
+    .primary-button:hover { background: #5EEAD4; }
+    .nav-button:hover { background: #183659; }
 
     @media (max-width: 900px) {
       .hero-grid,
@@ -620,8 +646,8 @@
       }
 
       .logo-image {
-        width: 58px;
-        height: 58px;
+        width: min(270px, 82vw);
+        height: auto;
       }
 
       .nav-links {
@@ -725,17 +751,8 @@
   <main class="page">
     <section class="hero">
       <nav class="nav">
-        <a class="brand" href="#">
-          <img
-            class="logo-image"
-            src="./restcue-alliance-mark.svg"
-            alt="RESTCUE Alliance logo"
-          />
-
-          <div>
-            <div class="brand-name">RESTCUE Alliance</div>
-            <div class="brand-sub">People. Standards. Progress.</div>
-          </div>
+        <a class="brand" href="#" aria-label="Roadside Professionals Alliance home">
+          <img class="logo-image" src="./roadside%20professional%20association%20horizontal.png" width="2172" height="724" alt="Roadside Professionals Alliance — Powered by RESTCUE" />
         </a>
 
         <div class="nav-links">
@@ -750,15 +767,15 @@
         <div>
           <div class="kicker">
             <span class="kicker-dot"></span>
-            RESTCUE Alliance
+            Roadside Professionals Alliance
           </div>
 
           <h1 class="hero-title">
-            Georgia’s network for verified roadside responders.
+            Advancing the roadside profession.
           </h1>
 
           <p class="hero-text">
-            RESTCUE Alliance is the professional standards and provider community behind the RESTCUE Network — built to verify,
+            The Roadside Professionals Alliance (RPA), powered by RESTCUE, is the professional community built to verify,
             certify, and connect Georgia roadside professionals with modern dispatch opportunities
             across Metro Atlanta and beyond.
           </p>
@@ -796,8 +813,8 @@
             <div class="profile-icon">
               <img
                 class="profile-logo"
-                src="./restcue-alliance-mark.svg"
-                alt="RESTCUE Alliance logo"
+                src="./roadside%20professional%20association%20logo%20shield.png"
+                alt="RPA institutional shield"
               />
             </div>
 
@@ -840,12 +857,12 @@
 
     <section class="section" id="membership">
       <div class="section-intro">
-        <p class="eyebrow">About RESTCUE Alliance</p>
+        <p class="eyebrow">About Roadside Professionals Alliance</p>
         <h2 class="section-title">
           A professional association built around roadside trust.
         </h2>
         <p class="section-text">
-          RESTCUE Alliance gives Georgia roadside providers a clear path to join, get verified,
+          Roadside Professionals Alliance gives Georgia roadside providers a clear path to join, get verified,
           complete onboarding, earn certification, and become eligible for RESTCUE’s
           customer-facing dispatch platform.
         </p>
@@ -892,10 +909,10 @@
 
     <section class="dark-band" id="dispatch">
       <div class="dark-inner">
-        <p class="eyebrow-peach">Why it matters</p>
+        <p class="eyebrow-accent">Why it matters</p>
         <h2 class="dark-title">Roadside help should not feel random.</h2>
         <p class="dark-text">
-          RESTCUE Alliance helps RESTCUE build a stronger local responder bench before scale.
+          RPA helps RESTCUE build a stronger network of qualified roadside professionals.
           That means better standards, clearer coverage, stronger trust, and a more
           professional experience for both customers and providers.
         </p>
@@ -973,7 +990,7 @@
           <p class="eyebrow">Certification levels</p>
           <h2 class="section-title">Create trust before the first job.</h2>
           <p class="section-text">
-            RESTCUE Alliance can support tiered provider badges so customers, dispatchers, and
+            RPA can support tiered provider badges so customers, dispatchers, and
             responders understand who is verified, trained, and preferred.
           </p>
         </div>
@@ -1008,23 +1025,25 @@
 
     <section class="cta-section" id="apply">
       <div class="cta-card">
-        <p class="eyebrow-peach">Now recruiting Georgia responders</p>
+        <p class="eyebrow-accent">Now recruiting Georgia responders</p>
         <h2 class="cta-title">Join the roadside network built for Metro Atlanta.</h2>
         <p class="cta-text">
-          Become part of RESTCUE Alliance, the professional community behind the RESTCUE Network.
+          Become part of Roadside Professionals Alliance, the professional community behind the RESTCUE Network.
           Get verified, build your responder profile, and become eligible for modern roadside
           dispatch opportunities.
         </p>
 
         <div class="hero-actions">
-          <a class="primary-button" href="https://alliance.getrestcue.com/apply">Apply to Join RESTCUE Alliance</a>
+          <a class="primary-button" href="https://alliance.getrestcue.com/apply">Apply to Join RPA</a>
           <a class="secondary-dark-button" href="https://alliance.getrestcue.com/apply">Partner With Us</a>
         </div>
       </div>
     </section>
 
     <footer class="footer">
-      RESTCUE Alliance · People. Standards. Progress.
+      <a class="footer-brand" href="#" aria-label="Roadside Professionals Alliance home"><img src="./roadside%20professional%20association%20logo%20.png" width="2172" height="724" alt="RPA — Powered by RESTCUE" loading="lazy" /></a>
+      <p class="footer-tagline">Professional standards. Trusted response.</p>
+      <p class="footer-network">People · Standards · Opportunity · Progress</p>
       <div style="margin-top:1rem;padding-top:1rem;border-top:1px solid currentColor;font-size:0.8rem;line-height:1.7">© <span data-family-copyright-year></span> <a href="https://williamsiiifamily.com/" style="color:inherit">Williams III Family Enterprises LLC</a>. All rights reserved.<br>30 N Gould St · Ste R · Sheridan, WY 82801</div>
     </footer>
   </main>
